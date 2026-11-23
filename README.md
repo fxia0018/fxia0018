@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg">
-  <img src="./assets/card-light.svg" width="100%" alt="natsuki — CS @ Monash '28, agents, MCP, RAG. 69 PRs opened, 20 merged upstream." />
+  <img src="./assets/card-light.svg" width="100%" alt="natsuki — CS @ Monash '28, agents, MCP, RAG. 70 PRs opened, 21 merged upstream." />
 </picture>
 
 ## Projects
@@ -16,8 +16,9 @@ Bugs I found, reproduced and fixed in other people's agent / RAG infrastructure.
 |:--|:--|
 | **[langgenius/dify](https://github.com/langgenius/dify)**<br><sub>★ 162k</sub> | [#44837](https://github.com/langgenius/dify/pull/44837) clean away unnecessary \_\_new\_\_ in tests |
 | **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)**<br><sub>★ 38k</sub> | [#5450](https://github.com/Tencent/WeKnora/pull/5450) treat an unset MCP selection mode as none, not all<br>[#5119](https://github.com/Tencent/WeKnora/pull/5119) strip host context from getUserQuery for save-to-knowledge-base<br>[#5057](https://github.com/Tencent/WeKnora/pull/5057) send Authorization header on legacy MinerU /file\_parse and /docs probes |
-| **[agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)**<br><sub>★ 36k</sub> | [#4058](https://github.com/agentscope-ai/agentscope/pull/4058) reject None metadata\_filter values on stores that cannot match null |
+| **[agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)**<br><sub>★ 37k</sub> | [#4058](https://github.com/agentscope-ai/agentscope/pull/4058) reject None metadata\_filter values on stores that cannot match null |
 | **[opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)**<br><sub>★ 18k</sub> | [#2885](https://github.com/opensandbox-group/OpenSandbox/pull/2885) stop snapshot template tests from writing time.Local<br>[#2842](https://github.com/opensandbox-group/OpenSandbox/pull/2842) set gin test mode once for controller tests |
+| **[TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox)**<br><sub>★ 13k</sub> | [#2343](https://github.com/TencentCloud/CubeSandbox/pull/2343) publish the log clock atomically |
 | **[Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)**<br><sub>★ 7.6k</sub> | [#783](https://github.com/Tencent/AI-Infra-Guard/pull/783) make GitClone retries work after a timeout<br>[#782](https://github.com/Tencent/AI-Infra-Guard/pull/782) keep files extracted from .tgz targets readable<br>[#781](https://github.com/Tencent/AI-Infra-Guard/pull/781) close each extracted zip entry before the next<br>[#777](https://github.com/Tencent/AI-Infra-Guard/pull/777) keep severity of CVSS-score and Chinese finding levels<br>[#776](https://github.com/Tencent/AI-Infra-Guard/pull/776) honor finish tool name casing<br>[#772](https://github.com/Tencent/AI-Infra-Guard/pull/772) lock the callback slice in TestRunner\_Callback\_Invoked<br>[#765](https://github.com/Tencent/AI-Infra-Guard/pull/765) stop writing a package global on every log call |
 | **[pydantic/logfire](https://github.com/pydantic/logfire)**<br><sub>★ 4.6k</sub> | [#2714](https://github.com/pydantic/logfire/pull/2714) materialize generator messages in instrument\_anthropic |
 | **[agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe)**<br><sub>★ 3.8k</sub> | [#753](https://github.com/agentscope-ai/ReMe/pull/753) bracket IPv6 hosts in startup banner URLs |
