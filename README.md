@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/card-dark.svg">
-  <img src="./assets/card-light.svg" width="100%" alt="natsuki — CS @ Monash '28, agents, MCP, RAG. 70 PRs opened, 21 merged upstream." />
+  <img src="./assets/card-light.svg" width="100%" alt="natsuki — CS @ Monash '28, agents, MCP, RAG. 71 PRs opened, 21 merged upstream." />
 </picture>
 
 ## Projects
