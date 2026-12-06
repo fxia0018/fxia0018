@@ -14,7 +14,7 @@ Bugs I found, reproduced and fixed in other people's agent / RAG infrastructure.
 <!-- merged:start -->
 | Project | What I fixed |
 |:--|:--|
-| **[langgenius/dify](https://github.com/langgenius/dify)**<br><sub>★ 162k</sub> | [#44837](https://github.com/langgenius/dify/pull/44837) clean away unnecessary \_\_new\_\_ in tests |
+| **[langgenius/dify](https://github.com/langgenius/dify)**<br><sub>★ 163k</sub> | [#44837](https://github.com/langgenius/dify/pull/44837) clean away unnecessary \_\_new\_\_ in tests |
 | **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)**<br><sub>★ 39k</sub> | [#5638](https://github.com/Tencent/WeKnora/pull/5638) reject null LKEAP scores instead of ranking them as zero<br>[#5450](https://github.com/Tencent/WeKnora/pull/5450) treat an unset MCP selection mode as none, not all<br>[#5119](https://github.com/Tencent/WeKnora/pull/5119) strip host context from getUserQuery for save-to-knowledge-base<br>[#5057](https://github.com/Tencent/WeKnora/pull/5057) send Authorization header on legacy MinerU /file\_parse and /docs probes |
 | **[agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope)**<br><sub>★ 37k</sub> | [#4058](https://github.com/agentscope-ai/agentscope/pull/4058) reject None metadata\_filter values on stores that cannot match null |
 | **[labring/FastGPT](https://github.com/labring/FastGPT)**<br><sub>★ 30k</sub> | [#8589](https://github.com/labring/FastGPT/pull/8589) avoid false-positive office detection for text containing 'word/' markers |
